@@ -1,5 +1,5 @@
-# tomasi-studio tap
+# tomasi-studio apps
 
 ```sh
-brew install tomasi-studio/tap/supertools
+brew install tomasi-studio/apps/supertools
 ```
