@@ -6,7 +6,7 @@ class Supertools < Formula
   sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :tahoe
 
   def install
     bin.install "supertools"
